@@ -13,7 +13,7 @@ description: Hatta compares buying a home in Australia to renting and investing 
 
 In 2025, Ben Felix, a Canadian investment manager, made a series of YouTube videos ([first](https://www.youtube.com/watch?v=lBG-g1CKfgs) and [second](https://www.youtube.com/watch?v=aU7v87EhDBI)) in which he modelled buying a place of residence in multiple Canadian cities and compared that to renting and investing the difference. Using historical data over twenty years, he showed that renters in his model ended with higher wealth than comparable homeowners in major Canadian cities including Toronto, Montreal, and Winnipeg (which, incidentally, is wonderful - the [human rights museum](https://humanrights.ca/) is well worth a visit).
 
-I wondered - what would the numbers look like for Australia? Though on the opposite sides of the world, Canada and Australia have similar housing markets. The Australian Dream of a quarter-acre suburban block with a front and back garden seem like a carbon copy of the Canadian (and for that matter American) Dream. 
+I wondered - what would the numbers look like for Australia? Though on the opposite sides of the world, Canada and Australia have similar housing markets. The Australian Dream of a quarter-acre suburban block with a front and back garden seems like a carbon copy of the Canadian (and for that matter American) Dream. 
 
 And in the past twenty years the (real and perceived) issues impacting the Canadian and Australian housing markets (and housing crises!) also seem similar. Landlords taking advantage of poor tenant protections and rental regulations. An array of issues being blamed for the spike in housing prices, from tax breaks for investment properties to rising construction costs and high rates of immigration. Increasing financial stress for both renters and mortgage payers.
 
@@ -27,7 +27,7 @@ For two-bedroom flats, only Adelaide had the owner end up with higher wealth tha
 
 <div class="flourish-embed flourish-table" data-src="visualisation/29978985"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29978985/thumbnail" width="100%" alt="table visualization" /></noscript></div>
 
-A major reason for this shocking result is that all the cities except Darwin, the renter spent less than the owner throughout the modelling horizon, with the average rental spending being 88.1% of apartment owner spending. The renter invested the difference into a low-cost market portfolio of 30% Australian shares and 70% international shares. With the portfolio's index growing at 8.06% per year from 2006 to 2025, renting and investing the difference led to good financial results.
+A major reason for this shocking result is that in all the cities except Darwin, the renter spent less than the owner throughout the modelling horizon, with the average rental spending being 88.1% of apartment owner spending. The renter invested the difference into a low-cost market portfolio of 30% Australian shares and 70% international shares. With the portfolio's index growing at 8.06% per year from 2006 to 2025, renting and investing the difference led to good financial results.
 
 (Before you ask, the model already accounts for mortgage payments staying the same while rent increases over 20 years. We'll look at the model and data details later in the article.)
 
@@ -161,7 +161,7 @@ The ending renter-to-owner wealth ratios were 1.15 for flats and 0.99 for houses
 {:.no_toc}
 ## Darwin
 
-The cost to rent a home in Darwin relative to ownership costs was the highest in the eight cities. Darwin is the only city analysed where the flat renter's cashflow costs were higher than the owner's at 103.3%. While the house renter's cashflow costs were still lower than the owner's, at 92.4% this is still the highest of the eight cities. This helped the Darwin owner came out ahead of the renter in the first half of the horizon, especially for flats.
+The cost to rent a home in Darwin relative to ownership costs was the highest in the eight cities. Darwin is the only city analysed where the flat renter's cashflow costs were higher than the owner's at 103.3%. While the house renter's cashflow costs were still lower than the owner's, at 92.4% this is still the highest of the eight cities. This helped the Darwin owner come out ahead of the renter in the first half of the horizon, especially for flats.
 
 <div class="flourish-embed flourish-chart" data-src="visualisation/30157294"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/30157294/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
 
@@ -185,9 +185,9 @@ The following sources were used for rent data:
 - Adelaide: Private rent report, South Australian Housing Trust.
 - Perth, Canberra, Hobart, Darwin: Due to the lack of suitable public data, I had to construct composite time series rents for both 2-bedroom units and 3-bedroom houses from the following sources, starting from highest priority:
     - Domain quarterly rental reports.
-    - Median weekly rents tables from Ableson and Joyeux (2023).
-    - Values from the Rental Affordability Index (RAI) for households renting median two-bedroom dwellings (for apartments) and median three-bedroom dwellings (for houses). For Perth, only the median was available, so I multiplied the median by scalars calibrated to Domain/Ableson and Joyeux values to get median apartment and house rents. For Darwin, no RAI data was available.
-    - Interpolation and extrapolation of Ableson and Joyeux data using the city's rent component of CPI.
+    - Median weekly rents tables from Abelson and Joyeux (2023).
+    - Values from the Rental Affordability Index (RAI) for households renting median two-bedroom dwellings (for apartments) and median three-bedroom dwellings (for houses). For Perth, only the median was available, so I multiplied the median by scalars calibrated to Domain/Abelson and Joyeux values to get median apartment and house rents. For Darwin, no RAI data was available.
+    - Interpolation and extrapolation of Abelson and Joyeux data using the city's rent component of CPI.
 
 Throughout the modelling horizon, the renter also incurs additional costs of $800 per year in December 2025 dollars to represent other renter-specific costs like moving costs and tenant insurance.
 
@@ -242,7 +242,7 @@ The model here makes many assumptions: 20% down payment, not considering capital
 
 One frequently cited advantage of buying a house is that it is the easiest way for a typical individual investor to lever up their investments, amplifying their potential return. For example, if someone buys a million dollar home with a 20% down payment ($200k) and then the house value goes up 10% to $1.1 million, they essentially get a 50% return because their net worth has increased by $100k just from the $200k down payment.
 
-But this leverage is no free lunch, as amplifying potential return also amplifies the downside risk of the investment; with the same example above, if the house value had instead gone down 10% to $900k, they'd take a 50% loss as their net worth went down from $200k to just $100k. This leverage also comes with the substantial cost of debt interest. In our model, with home loan rates being above 5% from 2006 to 2014, home loan debt interest were significant cashflow and opportunity costs that reduced the returns of highly leveraged home buyers.
+But this leverage is no free lunch, as amplifying potential return also amplifies the downside risk of the investment; with the same example above, if the house value had instead gone down 10% to $900k, they'd take a 50% loss as their net worth went down from $200k to just $100k. This leverage also comes with the substantial cost of debt interest. In our model, with home loan rates being above 5% from 2006 to 2014, home loan interest payments were significant cashflow and opportunity costs that reduced the returns of highly leveraged home buyers.
 
 Lower leverage for buying a home, i.e. buying it in cash, meant lower downside risk for the homeowner and much lower cashflow costs due to not having to pay a mortgage. But this also meant higher opportunity costs as the value of the home is locked up in the home instead of being invested in shares, partially cancelling out the benefits.
 
@@ -270,7 +270,7 @@ If you're still not satisfied then take the model and set the expense ratio to 1
 
 ## ...super?
 
-One very powerful method of tax minimisation that the renter can access with their extra cashflow is making concessional contributions into superannuation. The renter can use their extra cashflow to make concessional contributions into super, a very powerful method of tax minimisation. In fact, as the owner has to pay for a down payment and mortgage through earnings after income tax, while the renter can invest with concessional tax benefits, this benefit may be even more powerful than the CGT exemption for a primary home. (Although the First Home Super Saver Scheme does mean that part of a down payment can benefit from tax concessions in super, this was not available to home buyers in 2006.)
+The renter can use their extra cashflow to make concessional contributions into superannuation. This is a very powerful method of tax minimisation. In fact, as the owner has to pay for a down payment and mortgage through earnings after income tax, while the renter can invest with concessional tax benefits, this benefit may be even more powerful than the CGT exemption for a primary home. (Although the First Home Super Saver Scheme does mean that part of a down payment can benefit from tax concessions in super, this was not available to home buyers in 2006.)
 
 <div class="flourish-embed flourish-table" data-src="visualisation/30230697"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/30230697/thumbnail" width="100%" alt="table visualization" /></noscript></div>
 
@@ -290,7 +290,7 @@ After looking through all these numbers, tables, and charts, the natural answer 
 
 Well, there are a couple of things we can learn from this exercise. First, and perhaps most importantly, a lot of the conventional wisdom around renting versus owning doesn't seem to be holding up when interrogated with data and evidence. As renting and investing the difference in this model provided comparable (or better) financial outcomes to owning, popular beliefs like "renting is throwing money away" and "renting is just paying your landlord's mortgage" don't seem to hold up. Rather, renters who are disciplined and prudent so that they invest the difference - and will do so over many years - have a decent chance. And the model results show that historically they even moved ahead!
 
-We can also see that the costs of owning that are often not considered in detail, such as maintenance and depreciation costs but perhaps most importantly the opportunity cost of owning a primary home rather than renting and investing the difference, can have a significant impact on ending wealth outcomes. Other purported benefits of homeownership, like accessing leverage, also don't seem to be the silver bullet that it's often claimed to be, also because of costs that are often not modelled rigorously.
+We can also see that the costs of owning that are often not considered in detail, such as maintenance and depreciation costs but perhaps most importantly the opportunity cost of owning a primary home rather than renting and investing the difference, can have a significant impact on ending wealth outcomes. Other purported benefits of homeownership, like accessing leverage, also don't seem to be the silver bullets that they're often claimed to be, also because of costs that are often not modelled rigorously.
 
 Two potential criticisms of this article that I want to address are "this model isn't relevant because no renter would ever invest the difference", and "but the benefits of homeownership are more than financial". First, personal finance is personal. No one is the same: some people can and have invested the difference, and some people are more suited to the renting life. Second, if people understood the financial costs and tradeoffs they are making then they can make decisions that better suit their personalities and goals. A homeowner who likes owning can nonetheless understand that their home isn't necessarily the foolproof investment asset that conventional wisdom says it is, and plan accordingly to make sure they don't end up house poor. Conversely, a renter can understand that they aren't throwing money away by renting, and use the advantage of their lower cashflow costs by investing the difference instead of... throwing money away!
 
@@ -319,7 +319,7 @@ Hatta
 
 # Works cited
 
-Ableson, Peter and Roselyne Joyeux (September 2023). Housing prices and rents in Australia 1980-2023: Facts, explanations, and outcomes. Working Paper 14/2023, Tax and Transfer Policy Institute, Australian National University. <https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4591845>
+Abelson, Peter and Roselyne Joyeux (September 2023). Housing prices and rents in Australia 1980-2023: Facts, explanations, and outcomes. Working Paper 14/2023, Tax and Transfer Policy Institute, Australian National University. <https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4591845>
 
 Australian Bureau of Statistics. Census of Population and Housing (2006, 2011, 2016, 2021), [TableBuilder](https://www.abs.gov.au/statistics/microdata-tablebuilder/tablebuilder).
 
@@ -387,3 +387,4 @@ State Revenue Office of Tasmania. Rates of duty [property transfer duties]. <htt
 | 2026-09-13 | Minor edits to clarify wording                              |
 | 2026-09-16 | Added changelog & added "but what about" subsections to ToC |
 | 2026-09-16 | Clarification in taxes section                              |
+| 2026-12-07 | Minor corrections to grammar, spelling, and wording         |
